@@ -1,0 +1,12 @@
+{
+  "display_name": "Thinking Process Filter",
+  "loading_order": 10,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Antigravity",
+  "version": "1.0.0",
+  "homePage": "",
+  "description": "Silently filters model thinking/reasoning process from OpenAI, Gemini, and Anthropic responses without modifying upstream request parameters."
+}

@@ -1,0 +1,39 @@
+.st-tf-settings .st-tf-field {
+  margin: 10px 0 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.st-tf-settings .checkbox_label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.st-tf-settings .checkbox_label input[type='checkbox'] {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* Mobile adaptation */
+@media (max-width: 768px) {
+  .st-tf-settings .checkbox_label {
+    min-height: 36px;
+    align-items: center;
+    padding: 2px 0;
+  }
+
+  .st-tf-settings .checkbox_label input[type='checkbox'] {
+    width: 18px;
+    height: 18px;
+    margin-top: 0;
+  }
+
+  .st-tf-settings .text_pole {
+    min-height: 38px;
+    font-size: 16px; /* prevents iOS Safari auto-zoom on focus */
+  }
+}

@@ -1,0 +1,29 @@
+<div id="st_thinking_filter_settings" class="st-tf-settings">
+  <div class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+      <b>Thinking Process Filter</b>
+      <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content">
+      <label class="checkbox_label" for="st_tf_enabled">
+        <input id="st_tf_enabled" type="checkbox" />
+        <span>Enable thinking filter (leaves upstream request params untouched; never displays or saves thinking)</span>
+      </label>
+
+      <label class="checkbox_label" for="st_tf_filter_inline">
+        <input id="st_tf_filter_inline" type="checkbox" />
+        <span>Filter inline thinking tags in text (e.g. &lt;think&gt;...&lt;/think&gt;)</span>
+      </label>
+
+      <div class="st-tf-field">
+        <label for="st_tf_inline_tags">Inline tag names (comma-separated):</label>
+        <input
+          id="st_tf_inline_tags"
+          type="text"
+          class="text_pole"
+          placeholder="think, thinking, thought, reasoning"
+        />
+      </div>
+    </div>
+  </div>
+</div>
